@@ -1,0 +1,15 @@
+❯ python3 test_pose.py
+Reprojected Error with clean 2D points is 0.0000
+Pose Error with clean 2D points is 0.0000
+------------------------------
+Reprojected Error with noisy 2D points is 1.9937
+Pose Error with noisy 2D points is 0.0475
+
+❯ python3 test_camera_params.py
+Intrinsic Error with clean 2D points is 0.0000
+Rotation Error with clean 2D points is 0.0000
+Translation Error with clean 2D points is 0.0000
+------------------------------
+Intrinsic Error with noisy 2D points is 1.0345
+Rotation Error with noisy 2D points is 0.1976
+Translation Error with noisy 2D points is 0.8487
